@@ -10,6 +10,16 @@ gemini extensions install https://github.com/shisan12323/social-media-data-apis
 
 Restart Gemini CLI, inspect `/extensions list`, then use `/mcp auth socialmediascraper` for website sign-in and consent when requested. The extension connects directly to the hosted Streamable HTTP MCP at `https://socialmediascraper.org/mcp`; it installs no local server binary or hooks.
 
+## Qwen Code compatibility
+
+Qwen Code officially supports installing Gemini-format extension repositories:
+
+```sh
+qwen extensions install https://github.com/shisan12323/social-media-data-apis
+```
+
+This uses the same public package and hosted service. It is not a separate Qwen marketplace listing. CI checks installation/conversion using released Qwen Code; interactive account authorization and paid retrieval remain separate checks.
+
 ## API workflows
 
 - YouTube Search & Channel APIs

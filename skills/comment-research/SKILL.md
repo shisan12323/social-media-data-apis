@@ -5,7 +5,7 @@ description: "Use Social Media Scraper Social Media Comments API for public sour
 
 # Social Media Comments API
 
-Use the Social Media Scraper MCP for public source data. A website account and OAuth connection are required; use /mcp auth socialmediascraper when Gemini CLI requests authentication. Never ask for an API key or password in chat.
+Use the Social Media Scraper MCP for public source data. A website account and OAuth connection are required; complete your client's MCP OAuth sign-in flow when it requests authentication. Never ask for an API key or password in chat.
 
 For each data request:
 1. Call search_operations for the platform/task, then get_operation with the exact operation_id and input.

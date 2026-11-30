@@ -21,3 +21,19 @@ jobs:
           cat installed.txt
           grep -F social-media-data-apis installed.txt
           grep -F socialmediascraper installed.txt
+
+  qwen-install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Gemini-format extension with released Qwen Code
+        run: printf 'y\n' | npx --yes @qwen-code/qwen-code@0.29.1 extensions install . --consent
+      - name: Verify Qwen extension conversion and registration
+        run: |
+          npx --yes @qwen-code/qwen-code@0.29.1 extensions list > qwen-installed.txt 2>&1
+          cat qwen-installed.txt
+          grep -F social-media-data-apis qwen-installed.txt
+          grep -F socialmediascraper qwen-installed.txt

@@ -20,6 +20,12 @@ qwen extensions install https://github.com/shisan12323/social-media-data-apis
 
 This uses the same public package and hosted service. It is not a separate Qwen marketplace listing. CI checks installation/conversion using released Qwen Code; interactive account authorization and paid retrieval remain separate checks.
 
+## Kiro MCP configuration
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=Social%20Media%20Data%20APIs&config=%7B%22url%22%3A%22https%3A%2F%2Fsocialmediascraper.org%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+This opens Kiro with the production MCP URL pre-filled. Review the configuration and complete website OAuth. No tools are auto-approved. The repository contains integration configuration and skills, not the proprietary hosted backend. Kiro client conversation testing and Kiro registry acceptance have not been verified.
+
 ## API workflows
 
 - YouTube Search & Channel APIs

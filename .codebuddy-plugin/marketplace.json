@@ -1,0 +1,12 @@
+{
+  "name": "socialmediascraper-apis",
+  "owner": { "name": "SocialMediaScraper" },
+  "plugins": [
+    {
+      "name": "social-media-data-apis",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Eight public-data API workflows with website OAuth and prepaid API billing."
+    }
+  ]
+}

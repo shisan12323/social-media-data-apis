@@ -1,0 +1,12 @@
+{
+  "name": "social-media-data-apis",
+  "version": "1.0.0",
+  "description": "YouTube, TikTok, Instagram, Reddit, comments, transcript, ad-library and GitHub API workflows through SocialMediaScraper.",
+  "author": { "name": "SocialMediaScraper" },
+  "homepage": "https://socialmediascraper.org/mcp/",
+  "repository": "https://github.com/shisan12323/social-media-data-apis",
+  "license": "MIT",
+  "keywords": ["social-media-api", "mcp", "research"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

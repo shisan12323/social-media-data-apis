@@ -6,6 +6,18 @@ on:
 permissions:
   contents: read
 jobs:
+  codebuddy-install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Inspect released CodeBuddy plugin management commands
+        run: |
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 --version
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin --help
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin marketplace --help
   install:
     runs-on: ubuntu-latest
     steps:

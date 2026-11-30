@@ -17,7 +17,7 @@ jobs:
         run: printf 'y\n' | npx --yes @google/gemini-cli@0.71.1 extensions install . --consent --skip-settings
       - name: Verify installed extension
         run: |
-          npx --yes @google/gemini-cli@0.71.1 extensions list > installed.txt
+          npx --yes @google/gemini-cli@0.71.1 extensions list > installed.txt 2>&1
           cat installed.txt
           grep -F social-media-data-apis installed.txt
           grep -F socialmediascraper installed.txt

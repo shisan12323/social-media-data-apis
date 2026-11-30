@@ -13,11 +13,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Inspect released CodeBuddy plugin management commands
+      - name: Validate and install with released CodeBuddy Code
         run: |
           npx --yes @tencent-ai/codebuddy-code@2.188.0 --version
-          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin --help
-          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin marketplace --help
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin validate .
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin validate .codebuddy-plugin/marketplace.json
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin marketplace add .
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin install social-media-data-apis@socialmediascraper-apis
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin list > codebuddy-installed.txt 2>&1
+          cat codebuddy-installed.txt
+          grep -F social-media-data-apis codebuddy-installed.txt
   install:
     runs-on: ubuntu-latest
     steps:

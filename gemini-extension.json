@@ -1,0 +1,12 @@
+{
+  "name": "social-media-data-apis",
+  "version": "1.0.0",
+  "description": "Public profile, video search, comments, transcript, ad-library and GitHub APIs through Social Media Scraper.",
+  "mcpServers": {
+    "socialmediascraper": {
+      "httpUrl": "https://socialmediascraper.org/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

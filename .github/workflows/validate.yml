@@ -1,0 +1,23 @@
+name: Validate extension
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install with released Gemini CLI
+        run: npx --yes @google/gemini-cli@0.71.1 extensions install . --consent --skip-settings
+      - name: Verify installed extension
+        run: |
+          npx --yes @google/gemini-cli@0.71.1 extensions list > installed.txt
+          cat installed.txt
+          grep -F social-media-data-apis installed.txt
+          grep -F socialmediascraper installed.txt

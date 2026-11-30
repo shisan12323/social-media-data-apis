@@ -16,9 +16,9 @@ jobs:
       - name: Validate and install with released CodeBuddy Code
         run: |
           npx --yes @tencent-ai/codebuddy-code@2.188.0 --version
-          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin validate .
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin validate .codebuddy-plugin/plugin.json
           npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin validate .codebuddy-plugin/marketplace.json
-          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin marketplace add .
+          npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin marketplace add shisan12323/social-media-data-apis
           npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin install social-media-data-apis@socialmediascraper-apis
           npx --yes @tencent-ai/codebuddy-code@2.188.0 plugin list > codebuddy-installed.txt 2>&1
           cat codebuddy-installed.txt

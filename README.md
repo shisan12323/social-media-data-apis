@@ -1,4 +1,4 @@
-# Social Media Data APIs for Gemini CLI
+# SocialMediaScraper — Social Media Data APIs
 
 Public social-media profiles, video search, comments, available transcripts, ad-library data and GitHub repository data from [Social Media Scraper](https://socialmediascraper.org/mcp/).
 
@@ -19,6 +19,17 @@ qwen extensions install https://github.com/shisan12323/social-media-data-apis
 ```
 
 This uses the same public package and hosted service. It is not a separate Qwen marketplace listing. CI checks installation/conversion using released Qwen Code; interactive account authorization and paid retrieval remain separate checks.
+
+## CodeBuddy community plugin
+
+In CodeBuddy Code, add the public repository marketplace and install its plugin:
+
+```text
+/plugin marketplace add shisan12323/social-media-data-apis
+/plugin install social-media-data-apis@socialmediascraper-apis
+```
+
+Restart or use `/reload-plugins`, then complete the hosted MCP's website OAuth when requested. This distributes the same eight skills and production MCP endpoint. No hooks, local executables, stored credentials or automatic tool approvals are included. The community marketplace package has passed installation/listing checks with released CodeBuddy Code 2.188.0 in CI; interactive OAuth, conversation and paid retrieval in CodeBuddy remain separate checks. Official curated marketplace inclusion has not been observed.
 
 ## Kiro MCP configuration
 
